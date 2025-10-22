@@ -1,0 +1,52 @@
+Job Title: Front-End Developer
+
+Location: Remote / Hybrid
+
+Job Type: Full-Time
+
+About the Role:
+We are seeking a passionate and detail-oriented Front-End Developer to join our product team. The ideal candidate will build user-friendly and visually appealing web interfaces that deliver a seamless user experience.
+
+Key Responsibilities:
+
+Develop and maintain responsive web applications using modern front-end frameworks.
+
+Collaborate with designers and back-end developers to implement UI/UX designs.
+
+Optimize applications for maximum performance and scalability.
+
+Ensure code quality through testing, debugging, and code reviews.
+
+Stay updated with the latest front-end technologies and best practices.
+
+Required Skills:
+
+Proficiency in React, Next.js, and JavaScript (ES6+).
+
+Strong understanding of HTML5, CSS3, and responsive design principles.
+
+Familiarity with RESTful APIs and JSON data handling.
+
+Experience with Git version control.
+
+Strong problem-solving skills and attention to detail.
+
+Preferred Qualifications:
+
+Experience with state management libraries like Redux or Zustand.
+
+Knowledge of accessibility standards and SEO best practices.
+
+Exposure to CI/CD pipelines and deployment workflows.
+
+Bachelor’s degree in Computer Science, Engineering, or related field.
+
+What We Offer:
+
+Competitive salary and benefits package.
+
+Opportunity to work with a modern tech stack.
+
+Flexible work environment.
+
+Career growth opportunities.
